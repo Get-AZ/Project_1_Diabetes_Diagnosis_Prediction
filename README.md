@@ -10,6 +10,37 @@ the `Outcome` target in a diabetes dataset.
 
 ---
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Diabetes dataset"]
+  N2["Stratified split"]
+  N3["Training data"]
+  N4["Scaling and logistic regression"]
+  N5["Compare pipelines"]
+  N6["Zero handling, imputation and scaling"]
+  N7["Clinical logistic regression"]
+  N8["Baseline champion"]
+  N9["Saved pipeline"]
+  N10["Held-out data"]
+  N11["Holdout metrics"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N3 --> N6
+  N6 --> N7
+  N7 --> N5
+  N5 --> N8
+  N8 --> N9
+  N2 --> N10
+  N10 --> N11
+  N8 --> N11
+```
+
+Preprocessing is fitted on training rows. The comparison preserves the baseline pipeline as the champion.
+
 ## Project Overview
 
 This project demonstrates an end-to-end classical machine-learning workflow:
