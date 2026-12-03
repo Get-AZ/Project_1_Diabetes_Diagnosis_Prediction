@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415" role="img" aria-labelledby="title description">
+<title id="title">Project 1 Diabetes Diagnosis Prediction system architecture</title>
+<desc id="description">Partition the Pima Indians diabetes dataset. A stratified split reserves holdout rows for evaluation. Fit two logistic regression pipelines. One pipeline scales features. The other also treats selected zero values as missing and imputes them. Retain the scaled logistic regression baseline. The selected fitted pipeline is saved for reuse. Evaluate the pipeline on the holdout. The project reports classification metrics and compares how probability thresholds change those results.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3 L0 6 Z" fill="#48617a"/></marker></defs>
+<rect width="800" height="415" fill="#fff"/>
+<path d="M362 88 V114" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 193 V219" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 298 V324" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172a3d">
+<rect x="16" y="12" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="35" font-weight="700" font-size="17">Partition the Pima Indians diabetes dataset</text><text x="34" y="57" font-size="15">A stratified split reserves holdout rows for evaluation.</text>
+<rect x="16" y="117" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="140" font-weight="700" font-size="17">Fit two logistic regression pipelines</text><text x="34" y="162" font-size="15">One pipeline scales features. The other also treats selected zero values as</text><text x="34" y="181" font-size="15">missing and imputes them.</text>
+<rect x="16" y="222" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="245" font-weight="700" font-size="17">Retain the scaled logistic regression baseline</text><text x="34" y="267" font-size="15">The selected fitted pipeline is saved for reuse.</text>
+<rect x="16" y="327" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="350" font-weight="700" font-size="17">Evaluate the pipeline on the holdout</text><text x="34" y="372" font-size="15">The project reports classification metrics and compares how probability thresholds</text><text x="34" y="391" font-size="15">change those results.</text>
+</g>
+</svg>
