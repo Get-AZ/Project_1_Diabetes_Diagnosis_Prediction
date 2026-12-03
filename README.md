@@ -14,25 +14,17 @@ the `Outcome` target in a diabetes dataset.
 
 ```mermaid
 flowchart TD
-  N1["Pima Indians diabetes data and binary outcomes"]
-  N2["Create a stratified training and holdout split"]
-  N3["Fit scaling and logistic regression on training rows"]
-  N4["Compare the candidate pipelines"]
-  N5["Retain the scaled logistic regression baseline"]
-  N6["Save the selected fitted pipeline"]
-  N7["Fit the alternative with zero handling and imputation"]
-  N8["Reserve holdout rows for evaluation"]
-  N9["Report holdout metrics and inspect probability thresholds"]
+  N1["`**Partition the Pima Indians diabetes dataset**
+A stratified split reserves holdout rows for evaluation.`"]
+  N2["`**Fit two logistic regression pipelines**
+One pipeline scales features. The other also treats selected zero values as missing and imputes them.`"]
+  N3["`**Retain the scaled logistic regression baseline**
+The selected fitted pipeline is saved for reuse.`"]
+  N4["`**Evaluate the pipeline on the holdout**
+The project reports classification metrics and compares how probability thresholds change those results.`"]
   N1 --> N2
   N2 --> N3
   N3 --> N4
-  N4 --> N5
-  N5 --> N6
-  N2 --> N7
-  N7 --> N4
-  N2 --> N8
-  N8 --> N9
-  N5 --> N9
 ```
 
 The baseline combines StandardScaler and logistic regression. The alternative treats selected zero values as missing and adds imputation before scaling. Preprocessing is fitted on training rows. The threshold analysis illustrates effects on model metrics for this educational dataset.
