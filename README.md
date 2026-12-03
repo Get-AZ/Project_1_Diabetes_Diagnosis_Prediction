@@ -12,20 +12,7 @@ the `Outcome` target in a diabetes dataset.
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Partition the Pima Indians diabetes dataset**
-A stratified split reserves holdout rows for evaluation.`"]
-  N2["`**Fit two logistic regression pipelines**
-One pipeline scales features. The other also treats selected zero values as missing and imputes them.`"]
-  N3["`**Retain the scaled logistic regression baseline**
-The selected fitted pipeline is saved for reuse.`"]
-  N4["`**Evaluate the pipeline on the holdout**
-The project reports classification metrics and compares how probability thresholds change those results.`"]
-  N1 --> N2
-  N2 --> N3
-  N3 --> N4
-```
+![Project 1 Diabetes Diagnosis Prediction system architecture](docs/readme-system-architecture.svg)
 
 The baseline combines StandardScaler and logistic regression. The alternative treats selected zero values as missing and adds imputation before scaling. Preprocessing is fitted on training rows. The threshold analysis illustrates effects on model metrics for this educational dataset.
 
